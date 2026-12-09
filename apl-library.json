@@ -1,20 +1,20 @@
 {
-  "name": "qt_uiloader",
-  "package": "qt-UILoader",
-  "version": "1.0.0",
-  "title": "مكتبة qt_uiloader — مكتبة src للغة APL للغة APL",
-  "description": "مكتبة src للغة APL. كلمات عربية للغة APL تلف حزمة src.",
-  "entry": "qt_uiloader_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "qt-UILoader"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "qt_uiloader"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-qt_uiloader"
+ "name": "qt_uiloader",
+ "package": "qt-UILoader",
+ "version": "1.0.0",
+ "title": "مكتبة qt_uiloader للغة APL",
+ "description": "مكتبة src للغة APL. كلمات عربية للغة APL تلف حزمة src.",
+ "entry": "qt_uiloader_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "qt-UILoader"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "qt_uiloader"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-qt_uiloader"
 }
